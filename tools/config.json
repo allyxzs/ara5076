@@ -1,0 +1,33 @@
+{
+ "n": 5076,
+ "name": "Illustrated Fanzines Organizer",
+ "function": "illustrated fanzines organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "panel",
+ "port": 50760,
+ "defaults": [
+  26.0,
+  6.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  19.5,
+  3.25,
+  18.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (fanzine issues)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 20 h56 v80 H32 Z M32 20 l-10 10 v70 h10 M44 44 h32 M44 60 h32 M44 76 h20\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M88 20 l14 14\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
